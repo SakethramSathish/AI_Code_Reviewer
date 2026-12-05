@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+flake8
+mypy
+google-generativeai
+python-dotenv
